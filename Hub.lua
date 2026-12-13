@@ -1,7 +1,7 @@
 --[[
     VoidHub -- point d'entree unique
     Genere automatiquement par voidhub-bridge, ne pas editer a la main.
-    Build: 2026-12-08 18:13:26
+    Build: 2026-12-13 17:48:01
 ]]
 
 local UI_URL  = "https://raw.githubusercontent.com/csgo1compte-cloud/RayVoidUi/refs/heads/main/RayVoid"
@@ -43,6 +43,7 @@ local MAP = {
 	["10629695169"] = {{n="Tap-Simulator-REBORN",u="https://raw.githubusercontent.com/femmehomme90-web/RayVoid_Scripts/main/Tap-Simulator-REBORN"}},
 	["10636331438"] = {{n="Roll-a-Fisherman",u="https://raw.githubusercontent.com/femmehomme90-web/RayVoid_Scripts/main/Roll-a-Fisherman"}},
 	["10648820673"] = {{n="Karinderya",u="https://raw.githubusercontent.com/femmehomme90-web/RayVoid_Scripts/main/Karinderya"}},
+	["10701622575"] = {{n="Steal-an-Anime-Pack",u="https://raw.githubusercontent.com/femmehomme90-web/RayVoid_Scripts/main/Steal-an-Anime-Pack"}},
 	["10708913337"] = {{n="Anime-Dice",u="https://raw.githubusercontent.com/femmehomme90-web/RayVoid_Scripts/main/Anime-Dice"}},
 	["10740316645"] = {{n="My-Anime-Mine",u="https://raw.githubusercontent.com/femmehomme90-web/RayVoid_Scripts/main/My-Anime-Mine"}},
 	["10765288803"] = {{n="Break-and-Steal-an-Egg",u="https://raw.githubusercontent.com/femmehomme90-web/RayVoid_Scripts/main/Break-and-Steal-an-Egg"}},
