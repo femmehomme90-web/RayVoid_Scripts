@@ -1,7 +1,7 @@
 --[[
     VoidHub -- point d'entree unique
     Genere automatiquement par voidhub-bridge, ne pas editer a la main.
-    Build: 2026-12-14 10:26:52
+    Build: 2026-12-17 15:43:42
 ]]
 
 local UI_URL  = "https://raw.githubusercontent.com/csgo1compte-cloud/RayVoidUi/refs/heads/main/RayVoid"
@@ -52,6 +52,7 @@ local MAP = {
 	["10769315427"] = {{n="Steal-A-Pet-And-Ride-It",u="https://raw.githubusercontent.com/femmehomme90-web/RayVoid_Scripts/main/Steal-A-Pet-And-Ride-It"}},
 	["10771053183"] = {{n="Net-a-Fish",u="https://raw.githubusercontent.com/femmehomme90-web/RayVoid_Scripts/main/Net-a-Fish"}},
 	["10774071683"] = {{n="Fish-For-Sea-Animals",u="https://raw.githubusercontent.com/femmehomme90-web/RayVoid_Scripts/main/Fish-For-Sea-Animals"}},
+	["10774649708"] = {{n="Chop-a-Tree-and-Grow-an-Egg",u="https://raw.githubusercontent.com/femmehomme90-web/RayVoid_Scripts/main/Chop-a-Tree-and-Grow-an-Egg"}},
 	["10775691788"] = {{n="Throw-An-Egg-Into-Space",u="https://raw.githubusercontent.com/femmehomme90-web/RayVoid_Scripts/main/Throw-An-Egg-Into-Space"}},
 }
 
